@@ -1,0 +1,13 @@
+{
+  "name": "agrocoffee-testes",
+  "private": true,
+  "description": "Testes automatizados (Selenium WebDriver) do AgroCoffee",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 \"**/*.test.js\"",
+    "fluxo": "node --test fluxo-completo.test.js",
+    "areas": "node --test --test-concurrency=1 \"areas/*.test.js\""
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.27.0"
+  }
+}
